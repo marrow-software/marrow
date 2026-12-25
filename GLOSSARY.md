@@ -49,6 +49,11 @@ _Avoid_: remembered browser
 A copy of the user's content that opens without Marrow and without any secret.
 _Avoid_: backup, dump
 
+## import
+
+Bringing a readable export into an empty library, giving back the same content.
+_Avoid_: restore (that is for bringing pages back from the trash), upload
+
 ## library
 
 The set of a person's content that is locked and shared as one unit. Each person has exactly one for now.
