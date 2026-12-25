@@ -48,3 +48,38 @@ _Avoid_: remembered browser
 
 A copy of the user's content that opens without Marrow and without any secret.
 _Avoid_: backup, dump
+
+## library
+
+The set of a person's content that is locked and shared as one unit. Each person has exactly one for now.
+_Avoid_: vault, workspace
+
+## page
+
+A titled piece of writing that can hold subpages. Pages are the only way content is organised.
+_Avoid_: folder, node, note
+
+## subpage
+
+A page that sits under another page.
+_Avoid_: child node
+
+## version
+
+An earlier or current state of a page's body, kept unaltered. Renaming or moving a page does not make one.
+_Avoid_: revision, snapshot
+
+## conflict
+
+Two different bodies for one page, written on devices that had not seen each other's change. The user decides which to keep.
+_Avoid_: merge
+
+## trash
+
+Where pages the user has removed wait, with their subpages, until the user restores them or empties it.
+_Avoid_: archive
+
+## permanent delete
+
+Removing a page and all its versions for good.
+_Avoid_: purge, hard delete
