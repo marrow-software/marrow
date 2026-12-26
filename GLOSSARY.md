@@ -84,6 +84,21 @@ _Avoid_: revision, snapshot
 Two different bodies for one page, written on devices that had not seen each other's change. The user decides which to keep.
 _Avoid_: merge
 
+## page link
+
+A pointer in a page's body to another page. It keeps pointing at that page when it is renamed or moved.
+_Avoid_: wiki link, mention
+
+## backlink
+
+A page link seen from the other end: the list of pages that link to this one.
+_Avoid_: reference
+
+## favorite
+
+A page the user marked to find again quickly.
+_Avoid_: star, bookmark, pin
+
 ## trash
 
 Where pages the user has removed wait, with their subpages, until the user restores them or empties it.
