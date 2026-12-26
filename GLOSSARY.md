@@ -69,6 +69,11 @@ _Avoid_: folder, node, note
 A page that sits under another page.
 _Avoid_: child node
 
+## attachment
+
+A file added to a page. It belongs to that page alone and goes where the page goes.
+_Avoid_: asset, upload
+
 ## version
 
 An earlier or current state of a page's body, kept unaltered. Renaming or moving a page does not make one.
@@ -86,5 +91,5 @@ _Avoid_: archive
 
 ## permanent delete
 
-Removing a page and all its versions for good.
+Removing a page and all its versions, or a single attachment, for good.
 _Avoid_: purge, hard delete
